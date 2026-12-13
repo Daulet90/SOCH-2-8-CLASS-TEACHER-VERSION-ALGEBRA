@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ТЖБ №2 · Алгебра 8Ә · Мұғалімге арналған нұсқа</title>
+<style>
+  :root{--ink:#1b1f24;--muted:#5b6470;--line:#d5d9df;--bg:#f6f5f1;--navy:#1f3a5f;--soft:#eef2f7;--ok:#1e6b3a;--warn:#8a3b12}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:900px;margin:0 auto;padding:16px}
+  h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;color:var(--navy);margin:0}
+  .m{font-family:"Times New Roman",Georgia,serif;font-size:1.12em;white-space:nowrap}
+  .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px}
+  .frac>span{padding:0 4px;line-height:1.2}
+  .frac>span:first-child{border-bottom:1px solid currentColor}
+  .frac .m{font-size:1em}
+  .card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px;margin:14px 0}
+  .head{text-align:center;border-bottom:2px solid var(--navy);padding-bottom:14px;margin-bottom:14px}
+  .head .kind{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .head h1{font-size:26px;margin:6px 0 2px}
+  .badge{display:inline-block;margin-top:8px;font-size:13px;color:var(--warn);border:1px solid var(--warn);padding:2px 10px;border-radius:3px}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:15px}
+  .meta b{font-weight:normal;color:var(--muted)}
+  h2{font-size:21px;margin-bottom:10px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:var(--soft);font-weight:600}
+  .c{text-align:center}
+  .tabs{display:flex;gap:8px;margin:18px 0 4px;flex-wrap:wrap}
+  .tabs button{flex:1;min-width:140px;padding:11px;font-size:16px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:4px;cursor:pointer}
+  .tabs button.on{background:var(--navy);color:#fff}
+  .task{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;break-inside:avoid}
+  .th{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:10px}
+  .th .n{font-family:Georgia,serif;font-size:18px;color:var(--navy)}
+  .th .goal{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:1px 6px;border-radius:3px}
+  .th .pts{margin-left:auto;font-size:13px;color:var(--muted)}
+  .cond{margin-bottom:8px}
+  .lbl{font-weight:600;color:var(--navy);margin-top:6px}
+  .steps{margin:4px 0 8px;padding-left:22px}
+  .steps li{margin:3px 0}
+  .ans{background:#e8f3ec;border-left:3px solid var(--ok);padding:7px 10px;margin:8px 0}
+  .desc{margin:8px 0}
+  .err{font-size:14px;color:var(--warn);background:#fbf1ea;padding:6px 10px;border-radius:3px}
+  .note{font-size:14px;color:var(--muted);margin-top:8px}
+  .tools{text-align:right}
+  .tools button{padding:8px 16px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:4px;cursor:pointer;font-size:14px}
+  .vtitle{display:none}
+  @media (max-width:600px){ .wrap{padding:10px} .card,.task{padding:14px 12px} th,td{padding:6px} table{font-size:14px} }
+  @media print{
+    body{background:#fff;font-size:13px} .tabs,.tools{display:none}
+    .variant{display:block!important} .vtitle{display:block;page-break-before:always;margin-top:0}
+    .card,.task{border-color:#999} .m{white-space:normal}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tools"><button onclick="window.print()">Басып шығару / PDF</button></div>
+  <div class="card">
+    <div class="head">
+      <div class="kind">Тоқсандық жиынтық бағалау · ІІ тоқсан</div>
+      <h1>ТЖБ №2 · Алгебра · 8Ә</h1>
+      <div style="font-family:Georgia,serif;font-size:18px">«Квадрат теңдеулер» (8.2А бөлімі)</div>
+      <div class="badge">Мұғалімге арналған нұсқа: жауаптар, шешулер, бағалау критерийлері</div>
+    </div>
+    <div class="meta">
+      <b>Мұғалім:</b><span>математика пәнінің мұғалімі – Кунгозин Даулет Багдашұлы</span>
+      <b>Орындау уақыты:</b><span>40 минут</span>
+      <b>Жалпы балл:</b><span>20 балл · 12 тапсырма · 2 нұсқа</span>
+      <b>Тапсырма түрлері:</b><span>көп таңдаулы (ТЖ), қысқа сандық жауапты (ҚЖ)</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Жауаптар кілті</h2>
+    <table>
+      <tr><th class="c">№</th><th>1-нұсқа</th><th>2-нұсқа</th><th class="c">Балл</th></tr>
+      <tr><td>1</td><td>B</td><td>D</td><td>1</td></tr><tr><td>2</td><td><span class="m"><i>x</i>₁ = −3, <i>x</i>₂ = 3</span></td><td><span class="m"><i>x</i>₁ = −4, <i>x</i>₂ = 4</span></td><td>2</td></tr><tr><td>3</td><td><span class="m"><i>x</i>₁ = −2, <i>x</i>₂ = 7</span></td><td><span class="m"><i>x</i>₁ = −7, <i>x</i>₂ = 4</span></td><td>2</td></tr><tr><td>4</td><td><span class="m"><i>x</i>₁ + <i>x</i>₂ = −6; <i>x</i>₁ · <i>x</i>₂ = −16</span></td><td><span class="m"><i>x</i>₁ + <i>x</i>₂ = 7; <i>x</i>₁ · <i>x</i>₂ = −18</span></td><td>2</td></tr><tr><td>5</td><td>C</td><td>B</td><td>1</td></tr><tr><td>6</td><td><span class="m"><i>p</i> = 9</span></td><td><span class="m"><i>p</i> = 25</span></td><td>1</td></tr><tr><td>7</td><td><span class="m"><i>x</i>₂ = −4; <i>p</i> = 1</span></td><td><span class="m"><i>x</i>₂ = −3; <i>p</i> = −2</span></td><td>2</td></tr><tr><td>8</td><td>C</td><td>B</td><td>1</td></tr><tr><td>9</td><td><span class="m"><i>a</i> = 4; <i>b</i> = 5</span></td><td><span class="m"><i>a</i> = 3; <i>b</i> = 4</span></td><td>2</td></tr><tr><td>10</td><td>Ең үлкен түбірі <span class="m">3</span>; ең кіші оң түбірі <span class="m">2</span></td><td>Ең үлкен түбірі <span class="m">4</span>; ең кіші оң түбірі <span class="m">1</span></td><td>2</td></tr><tr><td>11</td><td>а) 2 түбір (B); ә) <span class="m">4</span></td><td>а) 2 түбір (B); ә) <span class="m">5</span></td><td>2</td></tr><tr><td>12</td><td>а) <span class="m"><i>x</i> ≠ 3</span> (B); ә) <span class="m"><i>x</i> = −2</span></td><td>а) <span class="m"><i>x</i> ≠ −5</span> (D); ә) <span class="m"><i>x</i> = 3</span></td><td>2</td></tr>
+      <tr><th colspan="3" style="text-align:right">Барлығы</th><th class="c">20</th></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Бағалау критерийлері</h2>
+    <table>
+      <tr><th>Бағалау критерийі</th><th class="c">Оқу мақсаты</th><th class="c">Тапсырма №</th><th class="c">Балл</th></tr>
+      <tr><td>Квадрат теңдеуді анықтайды</td><td class="c">8.2.2.1</td><td class="c">1</td><td class="c">1</td></tr><tr><td>Толымсыз квадрат теңдеулерді шешеді</td><td class="c">8.2.2.2</td><td class="c">2</td><td class="c">2</td></tr><tr><td>Квадрат теңдеулерді шешеді (түбірлер формуласы, параметр)</td><td class="c">8.2.2.3</td><td class="c">3, 6</td><td class="c">3</td></tr><tr><td>Виет теоремасын және оған кері теореманы қолданады</td><td class="c">8.2.2.4</td><td class="c">4, 5, 7</td><td class="c">5</td></tr><tr><td>Үшмүшеден екімүшенің толық квадратын бөледі</td><td class="c">8.2.1.2</td><td class="c">9</td><td class="c">2</td></tr><tr><td>Квадрат үшмүшені көбейткіштерге жіктейді</td><td class="c">8.2.1.3</td><td class="c">8</td><td class="c">1</td></tr><tr><td>Квадрат теңдеулерге келтірілетін теңдеулерді шешеді</td><td class="c">8.2.2.7</td><td class="c">10</td><td class="c">2</td></tr><tr><td>Модуль таңбасы бар теңдеулерді шешеді</td><td class="c">8.2.2.5</td><td class="c">11</td><td class="c">2</td></tr><tr><td>Бөлшек-рационал теңдеулерді шешеді</td><td class="c">8.2.2.6</td><td class="c">12</td><td class="c">2</td></tr>
+      <tr><th colspan="3" style="text-align:right">Барлығы</th><th class="c">20</th></tr>
+    </table>
+    <p class="note">Әр тапсырманың дескрипторлары төмендегі шешулерде берілген. Екі жауап өрісі бар тапсырмаларда әр дұрыс жауапқа 1 балл қойылады (2, 3-тапсырмаларда түбірлердің жазылу реті маңызды емес).</p>
+  </div>
+
+  <div class="card">
+    <h2>Баллды бағаға ауыстыру шкаласы</h2>
+    <table>
+      <tr><th>Пайыз</th><th class="c">0–39 %</th><th class="c">40–64 %</th><th class="c">65–84 %</th><th class="c">85–100 %</th></tr>
+      <tr><td>Балл (20-дан)</td><td class="c">0–7</td><td class="c">8–12</td><td class="c">13–16</td><td class="c">17–20</td></tr>
+      <tr><td>Баға</td><td class="c">«2»</td><td class="c">«3»</td><td class="c">«4»</td><td class="c">«5»</td></tr>
+    </table>
+    <p class="note">Электрондық тестте бетті жасырған әр жағдай үшін қорытынды баллдан 1 балл шегеріледі. Google кестесінде жинаған балл, жасыру саны және қорытынды балл бөлек көрсетіледі – шешімді мұғалім қабылдайды.</p>
+  </div>
+
+  <div class="tabs">
+    <button id="b1" class="on" onclick="sv(1)">1-нұсқа: шешулері</button>
+    <button id="b2" onclick="sv(2)">2-нұсқа: шешулері</button>
+  </div>
+  <div id="v1" class="variant"><h2 class="vtitle">1-нұсқа: шешулері</h2>
+<section class="task">
+  <div class="th"><span class="n">1-тапсырма</span><span class="goal">8.2.2.1</span><span class="pts">1 балл</span></div>
+  <div class="cond">Төмендегі теңдеулердің қайсысы квадрат теңдеу болып табылады?<br>A) <span class="m">3<i>x</i> − 5 = 0</span> &nbsp; B) <span class="m">2<i>x</i>² − 5<i>x</i> + 1 = 0</span> &nbsp; C) <span class="m"><i>x</i>³ + 2<i>x</i> = 0</span> &nbsp; D) <span class="frac m"><span><span class="m">1</span></span><span><span class="m"><i>x</i>²</span></span></span><span class="m"> + <i>x</i> = 4</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li>Квадрат теңдеу: <span class="m">a<i>x</i>² + b<i>x</i> + c = 0</span>, мұндағы <span class="m"><i>a</i> ≠ 0</span>.</li><li>A – сызықтық теңдеу; C – үшінші дәрежелі теңдеу; D – айнымалы бөлімде тұр (бөлшек-рационал теңдеу).</li><li>B: <span class="m"><i>a</i> = 2, <i>b</i> = −5, c = 1</span> – квадрат теңдеу.</li></ol>
+  <div class="ans"><b>Жауабы:</b> B</div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Квадрат теңдеуді анықтайды</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Бөлшек-рационал теңдеуді (D) квадрат теңдеу деп таңдау.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">2-тапсырма</span><span class="goal">8.2.2.2</span><span class="pts">2 балл</span></div>
+  <div class="cond">Толымсыз квадрат теңдеуді шешіңіз: <span class="m">2<i>x</i>² − 18 = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m">2<i>x</i>² = 18</span></li><li><span class="m"><i>x</i>² = 9</span></li><li><span class="m"><i>x</i> = ±3</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₁ = −3, <i>x</i>₂ = 3</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Бірінші түбірді табады</td><td class="c">1</td></tr><tr><td>Екінші түбірді табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Тек оң түбірді жазу (теріс түбірді ұмыту).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">3-тапсырма</span><span class="goal">8.2.2.3</span><span class="pts">2 балл</span></div>
+  <div class="cond">Квадрат теңдеуді түбірлер формуласы арқылы шешіңіз: <span class="m"><i>x</i>² − 5<i>x</i> − 14 = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>a</i> = 1, <i>b</i> = −5, c = −14</span></li><li><span class="m"><i>D</i> = <i>b</i>² − 4ac = 25 + 56 = 81</span></li><li><span class="m"><i>x</i> = </span><span class="frac m"><span><span class="m">5 ± 9</span></span><span><span class="m">2</span></span></span></li><li><span class="m"><i>x</i>₁ = </span><span class="frac m"><span><span class="m">5 − 9</span></span><span><span class="m">2</span></span></span><span class="m"> = −2, <i>x</i>₂ = </span><span class="frac m"><span><span class="m">5 + 9</span></span><span><span class="m">2</span></span></span><span class="m"> = 7</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₁ = −2, <i>x</i>₂ = 7</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Бірінші түбірді табады</td><td class="c">1</td></tr><tr><td>Екінші түбірді табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>D</i></span> есептегенде <span class="m">−4ac</span> таңбасын қате алу (<span class="m">25 − 56</span>).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">4-тапсырма</span><span class="goal">8.2.2.4</span><span class="pts">2 балл</span></div>
+  <div class="cond">Виет теоремасын қолданып, <span class="m"><i>x</i>² + 6<i>x</i> − 16 = 0</span> теңдеуін шешпей-ақ табыңыз: <span class="m"><i>x</i>₁ + <i>x</i>₂</span> және <span class="m"><i>x</i>₁ · <i>x</i>₂</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>D</i> = 36 + 64 = 100 > 0</span> – түбірлері бар.</li><li>Келтірілген теңдеу үшін: <span class="m"><i>x</i>₁ + <i>x</i>₂ = −<i>p</i>, <i>x</i>₁ · <i>x</i>₂ = <i>q</i></span>.</li><li><span class="m"><i>x</i>₁ + <i>x</i>₂ = −6, <i>x</i>₁ · <i>x</i>₂ = −16</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₁ + <i>x</i>₂ = −6; <i>x</i>₁ · <i>x</i>₂ = −16</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Түбірлердің қосындысын табады</td><td class="c">1</td></tr><tr><td>Түбірлердің көбейтіндісін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Қосындыны <span class="m">+6</span> деп жазу (минус таңбасын ұмыту).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">5-тапсырма</span><span class="goal">8.2.2.4</span><span class="pts">1 балл</span></div>
+  <div class="cond">Түбірлері <span class="m">3</span> және <span class="m">−5</span> болатын келтірілген квадрат теңдеуді таңдаңыз.<br>A) <span class="m"><i>x</i>² − 2<i>x</i> − 15 = 0</span> &nbsp; B) <span class="m"><i>x</i>² + 2<i>x</i> + 15 = 0</span> &nbsp; C) <span class="m"><i>x</i>² + 2<i>x</i> − 15 = 0</span> &nbsp; D) <span class="m"><i>x</i>² − 2<i>x</i> + 15 = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li>Виетке кері теорема: <span class="m"><i>p</i> = −(<i>x</i>₁ + <i>x</i>₂), <i>q</i> = <i>x</i>₁ · <i>x</i>₂</span>.</li><li><span class="m"><i>p</i> = −(3 + (−5)) = 2, <i>q</i> = 3 · (−5) = −15</span></li><li><span class="m"><i>x</i>² + 2<i>x</i> − 15 = 0</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> C</div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Виетке кері теорема бойынша теңдеу құрады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>p</i> = <i>x</i>₁ + <i>x</i>₂</span> деп алу (A жауабы).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">6-тапсырма</span><span class="goal">8.2.2.3</span><span class="pts">1 балл</span></div>
+  <div class="cond"><span class="m"><i>p</i></span> параметрінің қандай мәнінде <span class="m"><i>x</i>² − 6<i>x</i> + <i>p</i> = 0</span> теңдеуінің бір ғана түбірі болады?</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li>Теңдеудің бір түбірі болуы үшін <span class="m"><i>D</i> = 0</span>.</li><li><span class="m"><i>D</i> = 36 − 4<i>p</i> = 0</span></li><li><span class="m"><i>p</i> = 9</span> (сонда <span class="m"><i>x</i> = 3</span>).</li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>p</i> = 9</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Дискриминант шарты арқылы параметрдің мәнін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>D</i> > 0</span> шартын қолдану.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">7-тапсырма</span><span class="goal">8.2.2.4</span><span class="pts">2 балл</span></div>
+  <div class="cond"><span class="m"><i>x</i>² + p<i>x</i> − 12 = 0</span> теңдеуінің бір түбірі <span class="m">3</span>-ке тең. Екінші түбірін және <span class="m"><i>p</i></span> коэффициентін табыңыз.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>x</i>₁ · <i>x</i>₂ = −12</span> ⇒ <span class="m">3 · <i>x</i>₂ = −12</span> ⇒ <span class="m"><i>x</i>₂ = −4</span></li><li><span class="m"><i>x</i>₁ + <i>x</i>₂ = −<i>p</i></span> ⇒ <span class="m">3 + (−4) = −1 = −<i>p</i></span> ⇒ <span class="m"><i>p</i> = 1</span></li><li>Тексеру: <span class="m"><i>x</i>² + <i>x</i> − 12 = (<i>x</i> + 4)(<i>x</i> − 3)</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₂ = −4; <i>p</i> = 1</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Екінші түбірді табады</td><td class="c">1</td></tr><tr><td>Коэффициент <span class="m"><i>p</i></span>-ны табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>p</i> = −1</span> деп жазу (Виет теоремасындағы таңбаны ескермеу).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">8-тапсырма</span><span class="goal">8.2.1.3</span><span class="pts">1 балл</span></div>
+  <div class="cond"><span class="m">2<i>x</i>² − 7<i>x</i> + 3</span> квадрат үшмүшесін көбейткіштерге жіктеңіз.<br>A) <span class="m">(2<i>x</i> + 1)(<i>x</i> − 3)</span> &nbsp; B) <span class="m">(<i>x</i> − 1)(2<i>x</i> − 3)</span> &nbsp; C) <span class="m">(2<i>x</i> − 1)(<i>x</i> − 3)</span> &nbsp; D) <span class="m">(2<i>x</i> + 1)(<i>x</i> + 3)</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>D</i> = 49 − 24 = 25</span></li><li><span class="m"><i>x</i>₁ = </span><span class="frac m"><span><span class="m">7 − 5</span></span><span><span class="m">4</span></span></span><span class="m"> = </span><span class="frac m"><span><span class="m">1</span></span><span><span class="m">2</span></span></span><span class="m">, <i>x</i>₂ = </span><span class="frac m"><span><span class="m">7 + 5</span></span><span><span class="m">4</span></span></span><span class="m"> = 3</span></li><li><span class="m">a<i>x</i>² + b<i>x</i> + c = <i>a</i>(<i>x</i> − <i>x</i>₁)(<i>x</i> − <i>x</i>₂)</span>: <span class="m">2(<i>x</i> − </span><span class="frac m"><span><span class="m">1</span></span><span><span class="m">2</span></span></span><span class="m">)(<i>x</i> − 3) = (2<i>x</i> − 1)(<i>x</i> − 3)</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> C</div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Квадрат үшмүшені көбейткіштерге жіктейді</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>a</i></span> коэффициентін жіктеуде ескермеу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">9-тапсырма</span><span class="goal">8.2.1.2</span><span class="pts">2 балл</span></div>
+  <div class="cond"><span class="m"><i>x</i>² − 8<i>x</i> + 21</span> үшмүшесінен толық квадрат бөліп алып, <span class="m">(<i>x</i> − <i>a</i>)² + <i>b</i></span> түрінде жазыңыз.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>x</i>² − 8<i>x</i> + 21 = <i>x</i>² − 2 · <i>x</i> · 4 + 16 − 16 + 21</span></li><li><span class="m">= (<i>x</i> − 4)² + 5</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>a</i> = 4; <i>b</i> = 5</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Екімүшенің толық квадратын бөледі (<span class="m"><i>a</i></span>)</td><td class="c">1</td></tr><tr><td>Бос мүшені дұрыс табады (<span class="m"><i>b</i></span>)</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>b</i> = 21 + 16 = 37</span> деп қосып жіберу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">10-тапсырма</span><span class="goal">8.2.2.7</span><span class="pts">2 балл</span></div>
+  <div class="cond">Жаңа айнымалы енгізу әдісімен шешіңіз: <span class="m"><i>x</i>⁴ − 13<i>x</i>² + 36 = 0</span>. Ең үлкен түбірін және ең кіші оң түбірін жазыңыз.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>x</i>² = <i>t</i>, <i>t</i> ≥ 0</span>: <span class="m"><i>t</i>² − 13<i>t</i> + 36 = 0</span></li><li><span class="m"><i>t</i>₁ = 4, <i>t</i>₂ = 9</span> (екеуі де жарамды)</li><li><span class="m"><i>x</i>² = 4</span> ⇒ <span class="m"><i>x</i> = ±2</span>; <span class="m"><i>x</i>² = 9</span> ⇒ <span class="m"><i>x</i> = ±3</span></li><li>Түбірлері: <span class="m">−3; −2; 2; 3</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> Ең үлкен түбірі <span class="m">3</span>; ең кіші оң түбірі <span class="m">2</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Ең үлкен түбірін табады</td><td class="c">1</td></tr><tr><td>Ең кіші оң түбірін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>t</i></span> мәндерін (<span class="m">4; 9</span>) түбір деп жазу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">11-тапсырма</span><span class="goal">8.2.2.5</span><span class="pts">2 балл</span></div>
+  <div class="cond">Теңдеуді шешіңіз: <span class="m"><i>x</i>² − 2|<i>x</i>| − 8 = 0</span>. а) Түбірлер саны; ә) оң түбірі.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>x</i>² = |<i>x</i>|²</span>, <span class="m">|<i>x</i>| = <i>t</i>, <i>t</i> ≥ 0</span>: <span class="m"><i>t</i>² − 2<i>t</i> − 8 = 0</span></li><li><span class="m"><i>t</i>₁ = 4, <i>t</i>₂ = −2</span> – <span class="m"><i>t</i>₂ < 0</span>, жарамсыз.</li><li><span class="m">|<i>x</i>| = 4</span> ⇒ <span class="m"><i>x</i> = ±4</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> а) 2 түбір (B); ә) <span class="m">4</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Түбірлер санын анықтайды</td><td class="c">1</td></tr><tr><td>Оң түбірін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>t</i> = −2</span> мәнін жоймай, 4 түбір деп жауап беру.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">12-тапсырма</span><span class="goal">8.2.2.6</span><span class="pts">2 балл</span></div>
+  <div class="cond">Теңдеуді шешіңіз: <span class="frac m"><span><span class="m"><i>x</i>² − <i>x</i> − 6</span></span><span><span class="m"><i>x</i> − 3</span></span></span><span class="m"> = 0</span>. а) ММЖ; ә) түбірі.<br>а) A) <span class="m"><i>x</i> ≠ −2</span> &nbsp; B) <span class="m"><i>x</i> ≠ 3</span> &nbsp; C) <span class="m"><i>x</i> ≠ 3</span> және <span class="m"><i>x</i> ≠ −2</span> &nbsp; D) <span class="m"><i>x</i></span> – кез келген сан</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li>ММЖ: <span class="m"><i>x</i> − 3 ≠ 0</span> ⇒ <span class="m"><i>x</i> ≠ 3</span>.</li><li>Бөлшек нөлге тең ⇔ алымы нөлге тең: <span class="m"><i>x</i>² − <i>x</i> − 6 = 0</span>.</li><li><span class="m"><i>x</i>₁ = 3, <i>x</i>₂ = −2</span></li><li><span class="m"><i>x</i> = 3</span> ММЖ-ға жатпайды ⇒ бөгде түбір. Жауабы: <span class="m"><i>x</i> = −2</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> а) <span class="m"><i>x</i> ≠ 3</span> (B); ә) <span class="m"><i>x</i> = −2</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Мүмкін мәндер жиынын анықтайды</td><td class="c">1</td></tr><tr><td>Бөгде түбірді алып тастап, түбірді табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Бөгде түбірді (<span class="m"><i>x</i> = 3</span>) жауапқа қосу.</div>
+</section></div>
+  <div id="v2" class="variant" style="display:none"><h2 class="vtitle">2-нұсқа: шешулері</h2>
+<section class="task">
+  <div class="th"><span class="n">1-тапсырма</span><span class="goal">8.2.2.1</span><span class="pts">1 балл</span></div>
+  <div class="cond">Төмендегі теңдеулердің қайсысы квадрат теңдеу болып табылады?<br>A) <span class="m">5<i>x</i> + 2 = 0</span> &nbsp; B) <span class="m"><i>x</i>³ − <i>x</i>² = 1</span> &nbsp; C) <span class="frac m"><span><span class="m">2</span></span><span><span class="m"><i>x</i></span></span></span><span class="m"> + <i>x</i>² = 0</span> &nbsp; D) <span class="m">4 − <i>x</i>² + 3<i>x</i> = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li>Квадрат теңдеу: <span class="m">a<i>x</i>² + b<i>x</i> + c = 0</span>, <span class="m"><i>a</i> ≠ 0</span>.</li><li>A – сызықтық; B – үшінші дәрежелі; C – айнымалы бөлімде тұр.</li><li>D: <span class="m">−<i>x</i>² + 3<i>x</i> + 4 = 0</span>, <span class="m"><i>a</i> = −1 ≠ 0</span> – квадрат теңдеу.</li></ol>
+  <div class="ans"><b>Жауабы:</b> D</div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Квадрат теңдеуді анықтайды</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Мүшелердің орны ауысқандықтан D-ны квадрат теңдеу деп танымау.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">2-тапсырма</span><span class="goal">8.2.2.2</span><span class="pts">2 балл</span></div>
+  <div class="cond">Толымсыз квадрат теңдеуді шешіңіз: <span class="m">3<i>x</i>² − 48 = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m">3<i>x</i>² = 48</span></li><li><span class="m"><i>x</i>² = 16</span></li><li><span class="m"><i>x</i> = ±4</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₁ = −4, <i>x</i>₂ = 4</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Бірінші түбірді табады</td><td class="c">1</td></tr><tr><td>Екінші түбірді табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Тек оң түбірді жазу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">3-тапсырма</span><span class="goal">8.2.2.3</span><span class="pts">2 балл</span></div>
+  <div class="cond">Квадрат теңдеуді түбірлер формуласы арқылы шешіңіз: <span class="m"><i>x</i>² + 3<i>x</i> − 28 = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>a</i> = 1, <i>b</i> = 3, c = −28</span></li><li><span class="m"><i>D</i> = 9 + 112 = 121</span></li><li><span class="m"><i>x</i> = </span><span class="frac m"><span><span class="m">−3 ± 11</span></span><span><span class="m">2</span></span></span></li><li><span class="m"><i>x</i>₁ = </span><span class="frac m"><span><span class="m">−3 − 11</span></span><span><span class="m">2</span></span></span><span class="m"> = −7, <i>x</i>₂ = </span><span class="frac m"><span><span class="m">−3 + 11</span></span><span><span class="m">2</span></span></span><span class="m"> = 4</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₁ = −7, <i>x</i>₂ = 4</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Бірінші түбірді табады</td><td class="c">1</td></tr><tr><td>Екінші түбірді табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Формулада <span class="m">−<i>b</i></span> орнына <span class="m"><i>b</i></span> алу (жауап: <span class="m">7; −4</span>).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">4-тапсырма</span><span class="goal">8.2.2.4</span><span class="pts">2 балл</span></div>
+  <div class="cond">Виет теоремасын қолданып, <span class="m"><i>x</i>² − 7<i>x</i> − 18 = 0</span> теңдеуін шешпей-ақ табыңыз: <span class="m"><i>x</i>₁ + <i>x</i>₂</span> және <span class="m"><i>x</i>₁ · <i>x</i>₂</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>D</i> = 49 + 72 = 121 > 0</span> – түбірлері бар.</li><li><span class="m"><i>x</i>₁ + <i>x</i>₂ = −<i>p</i> = 7, <i>x</i>₁ · <i>x</i>₂ = <i>q</i> = −18</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₁ + <i>x</i>₂ = 7; <i>x</i>₁ · <i>x</i>₂ = −18</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Түбірлердің қосындысын табады</td><td class="c">1</td></tr><tr><td>Түбірлердің көбейтіндісін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Қосындыны <span class="m">−7</span> деп жазу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">5-тапсырма</span><span class="goal">8.2.2.4</span><span class="pts">1 балл</span></div>
+  <div class="cond">Түбірлері <span class="m">−2</span> және <span class="m">6</span> болатын келтірілген квадрат теңдеуді таңдаңыз.<br>A) <span class="m"><i>x</i>² + 4<i>x</i> − 12 = 0</span> &nbsp; B) <span class="m"><i>x</i>² − 4<i>x</i> − 12 = 0</span> &nbsp; C) <span class="m"><i>x</i>² − 4<i>x</i> + 12 = 0</span> &nbsp; D) <span class="m"><i>x</i>² + 4<i>x</i> + 12 = 0</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>p</i> = −(<i>x</i>₁ + <i>x</i>₂) = −(−2 + 6) = −4</span></li><li><span class="m"><i>q</i> = <i>x</i>₁ · <i>x</i>₂ = −2 · 6 = −12</span></li><li><span class="m"><i>x</i>² − 4<i>x</i> − 12 = 0</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> B</div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Виетке кері теорема бойынша теңдеу құрады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>p</i> = <i>x</i>₁ + <i>x</i>₂</span> деп алу (A жауабы).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">6-тапсырма</span><span class="goal">8.2.2.3</span><span class="pts">1 балл</span></div>
+  <div class="cond"><span class="m"><i>p</i></span> параметрінің қандай мәнінде <span class="m"><i>x</i>² + 10<i>x</i> + <i>p</i> = 0</span> теңдеуінің бір ғана түбірі болады?</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>D</i> = 0</span>: <span class="m">100 − 4<i>p</i> = 0</span></li><li><span class="m"><i>p</i> = 25</span> (сонда <span class="m"><i>x</i> = −5</span>).</li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>p</i> = 25</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Дискриминант шарты арқылы параметрдің мәнін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>D</i> = <i>b</i>² − 4ac</span> формуласында <span class="m"><i>b</i>²</span> орнына <span class="m"><i>b</i></span> алу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">7-тапсырма</span><span class="goal">8.2.2.4</span><span class="pts">2 балл</span></div>
+  <div class="cond"><span class="m"><i>x</i>² + p<i>x</i> − 15 = 0</span> теңдеуінің бір түбірі <span class="m">5</span>-ке тең. Екінші түбірін және <span class="m"><i>p</i></span> коэффициентін табыңыз.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m">5 · <i>x</i>₂ = −15</span> ⇒ <span class="m"><i>x</i>₂ = −3</span></li><li><span class="m"><i>x</i>₁ + <i>x</i>₂ = 5 + (−3) = 2 = −<i>p</i></span> ⇒ <span class="m"><i>p</i> = −2</span></li><li>Тексеру: <span class="m"><i>x</i>² − 2<i>x</i> − 15 = (<i>x</i> − 5)(<i>x</i> + 3)</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>x</i>₂ = −3; <i>p</i> = −2</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Екінші түбірді табады</td><td class="c">1</td></tr><tr><td>Коэффициент <span class="m"><i>p</i></span>-ны табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>p</i> = 2</span> деп жазу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">8-тапсырма</span><span class="goal">8.2.1.3</span><span class="pts">1 балл</span></div>
+  <div class="cond"><span class="m">3<i>x</i>² − 5<i>x</i> − 2</span> квадрат үшмүшесін көбейткіштерге жіктеңіз.<br>A) <span class="m">(3<i>x</i> − 1)(<i>x</i> + 2)</span> &nbsp; B) <span class="m">(3<i>x</i> + 1)(<i>x</i> − 2)</span> &nbsp; C) <span class="m">(3<i>x</i> + 2)(<i>x</i> − 1)</span> &nbsp; D) <span class="m">(3<i>x</i> − 2)(<i>x</i> + 1)</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>D</i> = 25 + 24 = 49</span></li><li><span class="m"><i>x</i>₁ = </span><span class="frac m"><span><span class="m">5 + 7</span></span><span><span class="m">6</span></span></span><span class="m"> = 2, <i>x</i>₂ = </span><span class="frac m"><span><span class="m">5 − 7</span></span><span><span class="m">6</span></span></span><span class="m"> = −</span><span class="frac m"><span><span class="m">1</span></span><span><span class="m">3</span></span></span></li><li><span class="m">3(<i>x</i> − 2)(<i>x</i> + </span><span class="frac m"><span><span class="m">1</span></span><span><span class="m">3</span></span></span><span class="m">) = (3<i>x</i> + 1)(<i>x</i> − 2)</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> B</div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Квадрат үшмүшені көбейткіштерге жіктейді</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Түбірлердің таңбасын ауыстырмай жазу (A жауабы).</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">9-тапсырма</span><span class="goal">8.2.1.2</span><span class="pts">2 балл</span></div>
+  <div class="cond"><span class="m"><i>x</i>² + 6<i>x</i> + 13</span> үшмүшесінен толық квадрат бөліп алып, <span class="m">(<i>x</i> + <i>a</i>)² + <i>b</i></span> түрінде жазыңыз.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>x</i>² + 6<i>x</i> + 13 = <i>x</i>² + 2 · <i>x</i> · 3 + 9 − 9 + 13</span></li><li><span class="m">= (<i>x</i> + 3)² + 4</span></li></ol>
+  <div class="ans"><b>Жауабы:</b> <span class="m"><i>a</i> = 3; <i>b</i> = 4</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Екімүшенің толық квадратын бөледі (<span class="m"><i>a</i></span>)</td><td class="c">1</td></tr><tr><td>Бос мүшені дұрыс табады (<span class="m"><i>b</i></span>)</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>b</i> = 13 + 9 = 22</span> деп қосып жіберу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">10-тапсырма</span><span class="goal">8.2.2.7</span><span class="pts">2 балл</span></div>
+  <div class="cond">Жаңа айнымалы енгізу әдісімен шешіңіз: <span class="m"><i>x</i>⁴ − 17<i>x</i>² + 16 = 0</span>. Ең үлкен түбірін және ең кіші оң түбірін жазыңыз.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m"><i>x</i>² = <i>t</i>, <i>t</i> ≥ 0</span>: <span class="m"><i>t</i>² − 17<i>t</i> + 16 = 0</span></li><li><span class="m"><i>t</i>₁ = 1, <i>t</i>₂ = 16</span></li><li><span class="m"><i>x</i>² = 1</span> ⇒ <span class="m"><i>x</i> = ±1</span>; <span class="m"><i>x</i>² = 16</span> ⇒ <span class="m"><i>x</i> = ±4</span></li><li>Түбірлері: <span class="m">−4; −1; 1; 4</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> Ең үлкен түбірі <span class="m">4</span>; ең кіші оң түбірі <span class="m">1</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Ең үлкен түбірін табады</td><td class="c">1</td></tr><tr><td>Ең кіші оң түбірін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>t</i> = 16</span> мәнін түбір деп жазу.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">11-тапсырма</span><span class="goal">8.2.2.5</span><span class="pts">2 балл</span></div>
+  <div class="cond">Теңдеуді шешіңіз: <span class="m"><i>x</i>² − 3|<i>x</i>| − 10 = 0</span>. а) Түбірлер саны; ә) оң түбірі.</div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li><span class="m">|<i>x</i>| = <i>t</i>, <i>t</i> ≥ 0</span>: <span class="m"><i>t</i>² − 3<i>t</i> − 10 = 0</span></li><li><span class="m"><i>t</i>₁ = 5, <i>t</i>₂ = −2</span> – <span class="m"><i>t</i>₂ < 0</span>, жарамсыз.</li><li><span class="m">|<i>x</i>| = 5</span> ⇒ <span class="m"><i>x</i> = ±5</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> а) 2 түбір (B); ә) <span class="m">5</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Түбірлер санын анықтайды</td><td class="c">1</td></tr><tr><td>Оң түбірін табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> <span class="m"><i>t</i> = −2</span> мәнін жоймау.</div>
+</section>
+<section class="task">
+  <div class="th"><span class="n">12-тапсырма</span><span class="goal">8.2.2.6</span><span class="pts">2 балл</span></div>
+  <div class="cond">Теңдеуді шешіңіз: <span class="frac m"><span><span class="m"><i>x</i>² + 2<i>x</i> − 15</span></span><span><span class="m"><i>x</i> + 5</span></span></span><span class="m"> = 0</span>. а) ММЖ; ә) түбірі.<br>а) A) <span class="m"><i>x</i> ≠ 3</span> &nbsp; B) <span class="m"><i>x</i> ≠ −5</span> және <span class="m"><i>x</i> ≠ 3</span> &nbsp; C) <span class="m"><i>x</i></span> – кез келген сан &nbsp; D) <span class="m"><i>x</i> ≠ −5</span></div>
+  <div class="lbl">Шешуі:</div><ol class="steps"><li>ММЖ: <span class="m"><i>x</i> + 5 ≠ 0</span> ⇒ <span class="m"><i>x</i> ≠ −5</span>.</li><li><span class="m"><i>x</i>² + 2<i>x</i> − 15 = 0</span>: <span class="m"><i>x</i>₁ = 3, <i>x</i>₂ = −5</span></li><li><span class="m"><i>x</i> = −5</span> ММЖ-ға жатпайды ⇒ бөгде түбір. Жауабы: <span class="m"><i>x</i> = 3</span>.</li></ol>
+  <div class="ans"><b>Жауабы:</b> а) <span class="m"><i>x</i> ≠ −5</span> (D); ә) <span class="m"><i>x</i> = 3</span></div>
+  <table class="desc"><tr><th>Дескриптор</th><th class="c">Балл</th></tr><tr><td>Мүмкін мәндер жиынын анықтайды</td><td class="c">1</td></tr><tr><td>Бөгде түбірді алып тастап, түбірді табады</td><td class="c">1</td></tr></table>
+  <div class="err"><b>Жиі кездесетін қате:</b> Бөгде түбірді (<span class="m"><i>x</i> = −5</span>) жауапқа қосу.</div>
+</section></div>
+</div>
+<script>
+function sv(n){
+  [1,2].forEach(k=>{document.getElementById('v'+k).style.display=k===n?'block':'none';document.getElementById('b'+k).classList.toggle('on',k===n);});
+}
+</script>
+</body>
+</html>
